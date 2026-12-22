@@ -135,6 +135,7 @@ TERM = [
     (r'毒素抗力', '毒性抗力'),               # Poison Resistance
     (r'強酸鏢', '酸蝕鏢'),                   # Acid Dart
     (r'(?<![蝕強])酸鏢', '酸蝕鏢'),
+    (r'卓克斯蟲族', '卓克斯'),                 # Trox（維護者 2026-09-24 定）
     (r'戰技精通', '戰技熟稔'),               # Maneuver Mastery
     (r'怖懼狂嚎|可怖狂嚎', '驚駭狂嚎'),        # Terrifying Howl
     (r'高等狩獵目標', '精通狩獵目標'),         # Improved Quarry
