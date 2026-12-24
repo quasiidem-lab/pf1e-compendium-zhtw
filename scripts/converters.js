@@ -22,7 +22,8 @@ export function actions(value, translations) {
     if (action.save?.description && data.savingThrow) {
       action.save.description = data.savingThrow;
     }
-    if (action.duration?.value && data.duration) {
+    // 只有單位是 spec 的持續時間是純文字；其他單位的 value 是算式（如 10 * @cl），翻了系統就算不出來。
+    if (action.duration?.units === 'spec' && action.duration.value && data.duration) {
       action.duration.value = data.duration;
     }
     if (action.target?.value && data.target) {
