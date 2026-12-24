@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-r"""從果園 CHM 產「變體、變體能力、種族特性、背景特性」四包的繁中對照檔。
+r"""從果園 CHM 產「變體、變體能力、種族特性、背景特性」四包的對照檔（繁中＋簡體）。
 
-    python _build/chm_packs.py          # 寫 translations/ 四個檔＋_build/審核/ 的收錄表、待核表
+    python _build/chm_packs.py          # 寫 translations/ 四個檔＋簡體模組同名四個檔＋_build/審核/ 的收錄表、待核表
     python _build/chm_packs.py --dry    # 只印統計，不寫
     跑完照例接 python _build/apply_terms.py
 
@@ -12,6 +12,9 @@ r"""從果園 CHM 產「變體、變體能力、種族特性、背景特性」�
   2. 數字：英文原文裡的數字（等級、加值、骰數、距離）要大半出現在中文內文
   3. 長度：中文字數跟英文字元數的比例要合理（太短＝只有摘要或切斷，太長＝吃進下一條）
   沒過的不寫進對照檔，列在 審核/四包-待核.tsv 並寫明原因。
+
+挑條目與核對只在繁體頁做一次；簡體版的內文取 CHM 簡體版同一頁的同一行（繁體頁是從簡體頁轉的，行數一樣），
+行對不上的才從繁體轉字形，跑完會印有幾條。
 
 同名條目用文件 ID 當鍵（Babele 先比對 ID 再比對名稱）。
 壞掉時的症狀：某包收錄數掉到 0 → 合集包路徑變了，或 CHM 換了標題寫法（看 HEAD）。
@@ -77,11 +80,11 @@ def norm(s):
 
 
 class Line:
-    __slots__ = ('raw', 't', 'pos', 'end', 'zh', 'en', 'k', 'solo', 'sig', 'bold', 'zhonly', 'table')
+    __slots__ = ('raw', 't', 'pos', 'end', 'zh', 'en', 'k', 'solo', 'sig', 'bold', 'zhonly', 'table', 'pg', 'ix')
 
 
-def page_lines(name):
-    s = B.page(TREE, name)
+def page_lines(name, tree=TREE):
+    s = B.page(tree, name)
     b = re.search(r'<BODY\b[^>]*>', s, re.I)
     start = b.end() if b else 0
     e = s.upper().rfind('</BODY>')
@@ -108,6 +111,7 @@ def page_lines(name):
             return
         L = Line()
         L.raw, L.t, L.pos, L.end, L.table = raw, t, a, z, table
+        L.pg, L.ix = name, len(out)
         L.zh = L.en = L.k = ''
         L.solo = False
         L.zhonly = ''
@@ -215,7 +219,17 @@ def split_head(L):
     return ''
 
 
-def body_html(first, lines):
+SRC = {}   # 繁體內文 → (標題行或 None, 內文各行)，給 cn_body() 找簡體頁的同一段
+
+
+def body_html(head, lines):
+    """head：標題行（冒號後面的內文算進來），不要標題行就給 None。"""
+    b = _body(split_head(head) if head else '', lines)
+    SRC[b] = (head, lines)
+    return b
+
+
+def _body(first, lines):
     raw = (first + '<BR>' if first else '') + '<BR>'.join(x.raw for x in lines)
     raw = re.sub(r'<!\[[^>]*>|\[(?:if|endif)[^\]]*\]', '', BB.sub('', raw))
     b = B.clean(raw, True)
@@ -230,6 +244,24 @@ def body_html(first, lines):
 
 def plain(b):
     return B.text(b)
+
+
+_cn = {}
+
+
+def cn_body(body):
+    """繁體內文對應的簡體原文；行數或長度對不上回 None。"""
+    head, lines = SRC[body]
+    pg = (head or lines[0]).pg
+    if pg not in _cn:
+        x = page_lines(pg, 'zh-cn') if (B.TREES['zh-cn'] / pg).exists() else []
+        _cn[pg] = x if len(x) == len(lines_of(pg)) else None
+    x = _cn[pg]
+    if x is None:
+        return None
+    b = _body(split_head(x[head.ix]) if head else '', [x[L.ix] for L in lines])
+    n, m = len(plain(b)), len(plain(body))
+    return b if abs(n - m) <= max(3, m * 0.03) else None
 
 
 _pages = {}
@@ -284,11 +316,18 @@ def meta_at(name, pos):
 class Out:
     def __init__(self, fname, label):
         self.fname, self.label, self.entries, self.ok, self.bad = fname, label, {}, [], []
+        self.cn, self.cn_conv = {}, []   # 簡體版條目、從繁體轉字形的條目
 
     def take(self, v, zh, body, L, pg, aon, lead=''):
         meta = meta_at(pg, L.pos)
         self.entries[v['_key']] = {'name': f'{zh} {v["name"]}', 'description': lead + body + B.credit(meta, aon, body)}
         self.ok.append([v['name'], zh, pg, plain(body)[:160], v['_en'][:200]])
+        s, c = B._TW2S.convert, cn_body(body)
+        if c is None:
+            self.cn_conv.append(v['name'])
+            c = s(body)
+        self.cn[v['_key']] = {'name': f'{s(zh)} {v["name"]}',
+                              'description': s(lead) + c + s(B.credit(meta, aon, body))}
 
     def reject(self, v, why, zh='', pg='', t=''):
         self.bad.append([v['name'], why, zh, pg, t[:160], v['_en'][:200]])
@@ -395,7 +434,7 @@ def build(pages):
         if why:
             oa.reject(v, why, L.zh, p, L.t)
         else:
-            oa.take(v, f'{CLASS_ZH.get(cls, cls)}（{L.zh}）', body_html('', sec), L, p, aon)
+            oa.take(v, f'{CLASS_ZH.get(cls, cls)}（{L.zh}）', body_html(None, sec), L, p, aon)
         # ---------- 該變體的能力（節尾放寬到下一個變體標題）----------
         sec = ls[i + 1:max(j, j2)]
         for b, f in fs:
@@ -424,11 +463,11 @@ def build(pages):
                     if Y.zhonly and not strong:
                         break
                     y += 1
-                body = body_html(split_head(X), sec[x + 1:y])
+                body = body_html(X, sec[x + 1:y])
                 w = verify(f['_en'], plain(body))
                 # 太長：只留標題那行（後面多半是沒附英文的下一條）
                 if w.startswith(('中文太長', '中文多出')) and split_head(X):
-                    b2 = body_html(split_head(X), [])
+                    b2 = body_html(X, [])
                     if not verify(f['_en'], plain(b2)):
                         body, w = b2, ''
                 if best is None or (best[2] and not w):
@@ -461,10 +500,10 @@ def build(pages):
                         or (len(N.t) < 16 and not re.search(r'[。，：]|^[．•·［\d+]', N.t))):
                     break
             j += 1
-        body = body_html(first, ls[i + 1:j])
+        body = body_html(L, ls[i + 1:j])
         w = verify(en, plain(body))
         if w and first:
-            b2 = body_html(first, [])
+            b2 = body_html(L, [])
             if not verify(en, plain(b2)):
                 return b2, ''
         return body, w
@@ -603,13 +642,16 @@ def main():
     ok, bad = [], []
     for o in outs:
         n = len(o.ok) + len(o.bad)
-        print(f'{o.label}：收 {len(o.ok)}／{n}')
+        print(f'{o.label}：收 {len(o.ok)}／{n}；簡體 {len(o.cn)} 條，其中 {len(o.cn_conv)} 條從繁體轉字形')
         for w, c in Counter(re.sub(r'（.*', '', x[1]) for x in o.bad).most_common():
             print(f'    沒收 {c:>5}  {w}')
         ok += [[o.label] + x for x in o.ok]
         bad += [[o.label] + x for x in o.bad]
         if not a.dry:
             B.save_tr(B.TR / o.fname, {'label': o.label, 'entries': dict(sorted(o.entries.items()))})
+            if B.OUT_CN.parent.exists():
+                B.save_tr(B.OUT_CN / o.fname, {'label': B._TW2S.convert(o.label), 'entries': dict(sorted(o.cn.items()))},
+                          ref=B.TR / o.fname)
     if not a.dry:
         tsv(HERE / '審核' / '四包-收錄.tsv', ['包', '英文', '中文', 'CHM頁', '中文內文開頭', '英文原文開頭'], ok)
         tsv(HERE / '審核' / '四包-待核.tsv', ['包', '英文', '沒收的原因', 'CHM中文', 'CHM頁', '中文內文開頭', '英文原文開頭'], bad)

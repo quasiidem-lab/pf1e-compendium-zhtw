@@ -169,7 +169,7 @@ WORDS = [
 ]
 
 # ---------------------------------------------------------------
-# CLASS_TW：職業名統一（Alchemist 照用語集，其餘照 CHM），所有檔的名稱與內文都套，只有繁體版（維護者 2026-12-24 定）。
+# CLASS_TW：職業名統一（Alchemist 照用語集，其餘照 CHM），所有檔的名稱與內文都套，繁簡都套（維護者 2026-12-24 定）。
 # 「反聖騎士」「業餘銃士」跟著變成「反聖武士」「業餘槍手」，也是他定的
 # ---------------------------------------------------------------
 CLASS_TW = [
@@ -275,7 +275,7 @@ def run(folder, cn, dry):
         import opencc
         _t = opencc.OpenCC('tw2s')
         conv = _t.convert
-    rules = make_rules(TERM, cn) + ([] if cn else make_rules(WORDS + CLASS_TW, False))
+    rules = make_rules(TERM + CLASS_TW, cn) if cn else make_rules(TERM + WORDS + CLASS_TW, False)
     names = dict(NAME)
     for a, b in TWINS.items():
         if a in names:
