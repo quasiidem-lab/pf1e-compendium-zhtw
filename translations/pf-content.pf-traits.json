@@ -91,11 +91,11 @@
     },
     "Alchemical Prodigy (Qadira)": {
       "name": "鍊金奇才 Alchemical Prodigy (Qadira)",
-      "description": "<p>你在年輕時便嶄露了科學與鍊金方面的才華，並被希望充分發揮你的潛能者嚴加教導。若你持有鍊金術職業特性，在計算你的化合煉成的持續時間時，視為你的鍊金術師等級比原來高1級。</p><p class=\"zhtw-credit\"><em>書目：PZO9441 沙之子民（People of the Sands）／背景特性｜AoN 出處：<a href=\"https://aonprd.com/TraitDisplay.aspx?ItemName=Alchemical%20Prodigy\">Archives of Nethys</a></em></p>"
+      "description": "<p>你在年輕時便嶄露了科學與鍊金方面的才華，並被希望充分發揮你的潛能者嚴加教導。若你持有鍊金術職業特性，在計算你的化合煉成的持續時間時，視為你的鍊金術士等級比原來高1級。</p><p class=\"zhtw-credit\"><em>書目：PZO9441 沙之子民（People of the Sands）／背景特性｜AoN 出處：<a href=\"https://aonprd.com/TraitDisplay.aspx?ItemName=Alchemical%20Prodigy\">Archives of Nethys</a></em></p>"
     },
     "Alchemical Prodigy (Thuvia)": {
       "name": "鍊金奇才 Alchemical Prodigy (Thuvia)",
-      "description": "<p>你在年輕時便嶄露了科學與鍊金方面的才華，並被希望充分發揮你的潛能者嚴加教導。若你持有鍊金術職業特性，在計算你的化合煉成的持續時間時，視為你的鍊金術師等級比原來高1級。</p><p class=\"zhtw-credit\"><em>書目：PZO9441 沙之子民（People of the Sands）／背景特性｜AoN 出處：<a href=\"https://aonprd.com/TraitDisplay.aspx?ItemName=Alchemical%20Prodigy\">Archives of Nethys</a></em></p>"
+      "description": "<p>你在年輕時便嶄露了科學與鍊金方面的才華，並被希望充分發揮你的潛能者嚴加教導。若你持有鍊金術職業特性，在計算你的化合煉成的持續時間時，視為你的鍊金術士等級比原來高1級。</p><p class=\"zhtw-credit\"><em>書目：PZO9441 沙之子民（People of the Sands）／背景特性｜AoN 出處：<a href=\"https://aonprd.com/TraitDisplay.aspx?ItemName=Alchemical%20Prodigy\">Archives of Nethys</a></em></p>"
     },
     "Aldori Caution": {
       "name": "劍豪之眼 Aldori Caution",
@@ -923,7 +923,7 @@
     },
     "Cross-Knowledge": {
       "name": "學識匯 Cross-Knowledge",
-      "description": "<p>每日1次，你能夠將飲下的一劑鍊金藥劑視為高出你的實際施法者等級1級，只要對應法術同時位於法師法術列表和鍊金術師公式列表中。</p><p class=\"zhtw-credit\"><em>書目：背景特性／魔法背景｜AoN 出處：<a href=\"https://aonprd.com/TraitDisplay.aspx?ItemName=Cross-Knowledge\">Archives of Nethys</a></em></p>"
+      "description": "<p>每日1次，你能夠將飲下的一劑鍊金藥劑視為高出你的實際施法者等級1級，只要對應法術同時位於法師法術列表和鍊金術士公式列表中。</p><p class=\"zhtw-credit\"><em>書目：背景特性／魔法背景｜AoN 出處：<a href=\"https://aonprd.com/TraitDisplay.aspx?ItemName=Cross-Knowledge\">Archives of Nethys</a></em></p>"
     },
     "Crowd Dodger": {
       "name": "人潮躲閃者 Crowd Dodger",
@@ -1311,7 +1311,7 @@
     },
     "Enduring Mutagen": {
       "name": "持久身 Enduring Mutagen",
-      "description": "<p>出於特殊訓練、身體特質、或是鍊金秘方，你的突變更加持久。你的突變引起的加值和減值持續時間延長每鍊金術師等級1分鐘。</p><p class=\"zhtw-credit\"><em>書目：背景特性／魔法背景｜AoN 出處：<a href=\"https://aonprd.com/TraitDisplay.aspx?ItemName=Enduring%20Mutagen\">Archives of Nethys</a></em></p>"
+      "description": "<p>出於特殊訓練、身體特質、或是鍊金秘方，你的突變更加持久。你的突變引起的加值和減值持續時間延長每鍊金術士等級1分鐘。</p><p class=\"zhtw-credit\"><em>書目：背景特性／魔法背景｜AoN 出處：<a href=\"https://aonprd.com/TraitDisplay.aspx?ItemName=Enduring%20Mutagen\">Archives of Nethys</a></em></p>"
     },
     "Enemy of Delusion (Andoletta)": {
       "name": "迷妄之敵 Enemy of Delusion (Andoletta)",
@@ -4279,7 +4279,7 @@
     },
     "Unstable Mutagen": {
       "name": "千機變 Unstable Mutagen",
-      "description": "<p>你發現或被教導了一種使自身變異更不穩定——但也更強大的法門。每日1次，你可以創造一次不穩定突變藥劑。它在大多方面類似正常的【突變藥劑】，但也因不穩定性而獲得一種優勢或劣勢。骰1d6以決定不穩定的影響結果。</p><table> <tbody> <tr> <td> <b>d6</b><b></b></td> <td> <b></b></td> <td> <b>不穩定突變效果</b><b></b></td></tr> <tr> <td> <b>1</b><b></b></td> <td> </td> <td> 【突變藥劑】持續每鍊金術師等級5分鐘</td></tr> <tr> <td> <b>2</b><b></b></td> <td> </td> <td> 【突變藥劑】持續每鍊金術師等級20分鐘</td></tr> <tr> <td> <b>3</b><b></b></td> <td> </td> <td> 【突變藥劑】無法帶來天生護甲加值</td></tr> <tr> <td> <b>4</b><b></b></td> <td> </td> <td> 【突變藥劑】帶來的天生護甲加值提升2點</td></tr> <tr> <td> <b>5</b><b></b></td> <td> </td> <td> 【突變藥劑】造成的心智屬性減值提高2點</td></tr> <tr> <td> <b>6</b><b></b></td> <td> </td> <td> 【突變藥劑】不會造成心智屬性降低</td></tr></tbody></table><p class=\"zhtw-credit\"><em>書目：背景特性／魔法背景｜AoN 出處：<a href=\"https://aonprd.com/TraitDisplay.aspx?ItemName=Unstable%20Mutagen\">Archives of Nethys</a></em></p>"
+      "description": "<p>你發現或被教導了一種使自身變異更不穩定——但也更強大的法門。每日1次，你可以創造一次不穩定突變藥劑。它在大多方面類似正常的【突變藥劑】，但也因不穩定性而獲得一種優勢或劣勢。骰1d6以決定不穩定的影響結果。</p><table> <tbody> <tr> <td> <b>d6</b><b></b></td> <td> <b></b></td> <td> <b>不穩定突變效果</b><b></b></td></tr> <tr> <td> <b>1</b><b></b></td> <td> </td> <td> 【突變藥劑】持續每鍊金術士等級5分鐘</td></tr> <tr> <td> <b>2</b><b></b></td> <td> </td> <td> 【突變藥劑】持續每鍊金術士等級20分鐘</td></tr> <tr> <td> <b>3</b><b></b></td> <td> </td> <td> 【突變藥劑】無法帶來天生護甲加值</td></tr> <tr> <td> <b>4</b><b></b></td> <td> </td> <td> 【突變藥劑】帶來的天生護甲加值提升2點</td></tr> <tr> <td> <b>5</b><b></b></td> <td> </td> <td> 【突變藥劑】造成的心智屬性減值提高2點</td></tr> <tr> <td> <b>6</b><b></b></td> <td> </td> <td> 【突變藥劑】不會造成心智屬性降低</td></tr></tbody></table><p class=\"zhtw-credit\"><em>書目：背景特性／魔法背景｜AoN 出處：<a href=\"https://aonprd.com/TraitDisplay.aspx?ItemName=Unstable%20Mutagen\">Archives of Nethys</a></em></p>"
     },
     "Unswaying Love (Shelyn)": {
       "name": "忠貞的愛 Unswaying Love (Shelyn)",

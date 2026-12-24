@@ -155,7 +155,7 @@
     },
     "Alchemical Strike": {
       "name": "鍊金打擊 Alchemical Strike",
-      "description": "<p>你專注於一次攻擊中，大幅度提升了你投擲的鍊金物品的效果。</p><p>先決條件：隨手投擲，BAB+6</p><p>專長效果：你可以以一次全力攻擊投擲單一個鍊金物品，提升該鍊金藥劑的效果。當你用全力攻擊投擲單一個鍊金物品時，該物品造成的所有效果DC+2。當你的BAB加值達到+11以及之後的每多5點，DC就再增加2.該專長不能應用在鍊金術師的鍊金炸彈上。</p><p>特殊：鍊金術師可以選擇該專長來取代一個鍊金術士科研發現。他不需要達到該專長的先決條件。鍊金術士使用他的職業等級而非BAB來計算該專長中涉及BAB的效果。</p><p><b>脫節凝視 disconnected stare</b><b>（戰鬥，凝視）</b></p><p class=\"zhtw-credit\"><em>書目：PZO9468 魔法戰術工具箱（Magic Tactics Toolbox）／專長｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Alchemical%20Strike\">Archives of Nethys</a></em></p>"
+      "description": "<p>你專注於一次攻擊中，大幅度提升了你投擲的鍊金物品的效果。</p><p>先決條件：隨手投擲，BAB+6</p><p>專長效果：你可以以一次全力攻擊投擲單一個鍊金物品，提升該鍊金藥劑的效果。當你用全力攻擊投擲單一個鍊金物品時，該物品造成的所有效果DC+2。當你的BAB加值達到+11以及之後的每多5點，DC就再增加2.該專長不能應用在鍊金術士的鍊金炸彈上。</p><p>特殊：鍊金術士可以選擇該專長來取代一個鍊金術士科研發現。他不需要達到該專長的先決條件。鍊金術士使用他的職業等級而非BAB來計算該專長中涉及BAB的效果。</p><p><b>脫節凝視 disconnected stare</b><b>（戰鬥，凝視）</b></p><p class=\"zhtw-credit\"><em>書目：PZO9468 魔法戰術工具箱（Magic Tactics Toolbox）／專長｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Alchemical%20Strike\">Archives of Nethys</a></em></p>"
     },
     "Aldori Artistry": {
       "name": "奧多里戰鬥技藝 Aldori Artistry",
@@ -1371,7 +1371,7 @@
     },
     "Burn! Burn! Burn!": {
       "name": "燒！燒！燒！ Burn! Burn! Burn!",
-      "description": "<em>你對縱火及玩火的熱愛上升到了一個新的高度。</em><br/><br/><b>先決條件: </b>解除裝置1級，地精。<br/><br/><b>專長效果: </b>當你使用來源於鍊金或非魔法的火焰攻擊（比如熾火膠或火把）時額外獲得1d4火焰傷害，在避免被火灼燒或者撲滅身上火焰時的反射豁免檢定獲得+4表現加值。該專長造成的額外傷害不適用於魔法性質的攻擊（比如鍊金術師的鍊金炸彈）以及濺射傷害。<br/><br/><b>資源出處: </b>Advanced Race Guide pg. 118Goblins of Golarion pg. 24<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Burn!%20Burn!%20Burn!"
+      "description": "<em>你對縱火及玩火的熱愛上升到了一個新的高度。</em><br/><br/><b>先決條件: </b>解除裝置1級，地精。<br/><br/><b>專長效果: </b>當你使用來源於鍊金或非魔法的火焰攻擊（比如熾火膠或火把）時額外獲得1d4火焰傷害，在避免被火灼燒或者撲滅身上火焰時的反射豁免檢定獲得+4表現加值。該專長造成的額外傷害不適用於魔法性質的攻擊（比如鍊金術士的鍊金炸彈）以及濺射傷害。<br/><br/><b>資源出處: </b>Advanced Race Guide pg. 118Goblins of Golarion pg. 24<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Burn!%20Burn!%20Burn!"
     },
     "Burning Amplification": {
       "name": "燃燒擴增 Burning Amplification",
@@ -3607,7 +3607,7 @@
     },
     "Eldritch Researcher": {
       "name": "魔能學者 Eldritch Researcher",
-      "description": "<p><b><i>你尋求魔法能量的嶄新應用。</i></b></p><p><b>先決條件</b>：你必須創造出一個新法術；或擁有“萬物之理（The Way Things Work）”角色背景。</p><p><b>即時收益</b>：當你施展自己創造出的法術時CL+1。此外，你的法術辨識檢定+2。如果你在法術辨識技能受訓10級以上，該加值升至+4。</p><p><b>專長目標</b>：創造出一個6級以上的新法術。</p><p><b>完成收益</b>：當你施展自己創造出的法術時豁免DC+1。此外，你超魔施展自創法術時的法術環位提升減少1級。你無法通過此方式將超魔後的法術降低到其原本環位之下。</p><p><b>特殊備註</b>：為從此專長中受益，一個自創法術必須有其完整描述。僅對原有法術做出微調（如相比“延遲爆裂火球術”與“火球術”）的法術無法獲益。鍊金術師也可以從此專長中受益，因為他們的鍊金藥劑本質也是法術。</p><p class=\"zhtw-credit\"><em>譯者：傻豆｜書目：專長／UCa 極限戰役｜CHM 出處：<a href=\"https://www.goddessfantasy.net/bbs/index.php?topic=60891\">果園原帖</a>（CHM v3.0.4）｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Eldritch%20Researcher\">Archives of Nethys</a></em></p>"
+      "description": "<p><b><i>你尋求魔法能量的嶄新應用。</i></b></p><p><b>先決條件</b>：你必須創造出一個新法術；或擁有“萬物之理（The Way Things Work）”角色背景。</p><p><b>即時收益</b>：當你施展自己創造出的法術時CL+1。此外，你的法術辨識檢定+2。如果你在法術辨識技能受訓10級以上，該加值升至+4。</p><p><b>專長目標</b>：創造出一個6級以上的新法術。</p><p><b>完成收益</b>：當你施展自己創造出的法術時豁免DC+1。此外，你超魔施展自創法術時的法術環位提升減少1級。你無法通過此方式將超魔後的法術降低到其原本環位之下。</p><p><b>特殊備註</b>：為從此專長中受益，一個自創法術必須有其完整描述。僅對原有法術做出微調（如相比“延遲爆裂火球術”與“火球術”）的法術無法獲益。鍊金術士也可以從此專長中受益，因為他們的鍊金藥劑本質也是法術。</p><p class=\"zhtw-credit\"><em>譯者：傻豆｜書目：專長／UCa 極限戰役｜CHM 出處：<a href=\"https://www.goddessfantasy.net/bbs/index.php?topic=60891\">果園原帖</a>（CHM v3.0.4）｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Eldritch%20Researcher\">Archives of Nethys</a></em></p>"
     },
     "Electric Discharge": {
       "name": "Electric Discharge",
@@ -4755,7 +4755,7 @@
     },
     "Flame Heart": {
       "name": "燃燒之心 Flame Heart",
-      "description": "<p><b><i>你精通了與火焰有關的魔法與鍊金術。</i></b></p><p><b>先決條件</b>：馴火者，角色等級5，地精。</p><p><b>專長效果</b>：你獲得火焰抗力5。當你施放帶有〔火〕描述符的法術或投擲造成火焰傷害的鍊金炸彈時，你的CL或鍊金術師等級視為比實際高1級。</p><p class=\"zhtw-credit\"><em>譯者：四月，月夜白雨，他化自在天，弒君者伊恩｜書目：專長／ARG 進階種族手冊｜CHM 出處：<a href=\"https://www.goddessfantasy.net/bbs/index.php?topic=63055.msg585513#msg585513\">果園原帖</a>（CHM v3.0.4）｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Flame%20Heart\">Archives of Nethys</a></em></p>"
+      "description": "<p><b><i>你精通了與火焰有關的魔法與鍊金術。</i></b></p><p><b>先決條件</b>：馴火者，角色等級5，地精。</p><p><b>專長效果</b>：你獲得火焰抗力5。當你施放帶有〔火〕描述符的法術或投擲造成火焰傷害的鍊金炸彈時，你的CL或鍊金術士等級視為比實際高1級。</p><p class=\"zhtw-credit\"><em>譯者：四月，月夜白雨，他化自在天，弒君者伊恩｜書目：專長／ARG 進階種族手冊｜CHM 出處：<a href=\"https://www.goddessfantasy.net/bbs/index.php?topic=63055.msg585513#msg585513\">果園原帖</a>（CHM v3.0.4）｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Flame%20Heart\">Archives of Nethys</a></em></p>"
     },
     "Flame Warrior": {
       "name": "烈火戰士 Flame Warrior",
@@ -6019,7 +6019,7 @@
     },
     "Implant Bomb": {
       "name": "植入式炸彈 Implant Bomb",
-      "description": "<p><b><i>你可以將一枚炸彈植入生物體內，並且在其死亡時或者</i></b><b><i>24</i></b><b><i>小時候引爆。</i></b></p><p><b>先決條件</b>：醫療5級，【定時炸彈】科研發現。</p><p><b>專長效果</b>：你可以在一個自願或是無助的生物（一個被你控制的無心智生物被視為自願的，例如一隻殭屍）體內植入一枚炸彈。這耗時1小時並且消耗1次你每日【鍊金炸彈】能力的使用次數。當被植入炸彈的生物死亡或是被破壞時，炸彈在生物的所在格被引爆，就好像你用設置了【定時炸彈】一般（儘管你可以將炸彈的威力設置的比通常更低）。你可以如常將任何影響炸彈效果的科研發現加在植入式炸彈中（例如【酸性炸彈】、【霜凍炸彈】、【煙霧炸彈】等）。炸彈會在被植入生物24小時候自動引爆。</p><p>如果你花費價值150gp的鍊金藥物在每個炸彈傷害骰上（例如5d6的炸彈花費750gp），炸彈不會在24小時候自動引爆，而只會在生物死亡或被破壞時爆炸（24小時後，“植入式炸彈”不再佔用你炸彈的每日使用次數）。</p><p>植入一枚炸彈就好像使用醫療技能治療致命傷害一般，除非生物被魔法治癒或者擁有諸如再生、快速治療之類的能力，否則會在生物身上留下傷疤。一些生物（例如泥形生物、元素、和無實體的生物）無法被植入炸彈。移除一枚植入式炸彈需要先通過一個治療致命傷害的醫療檢定，然後再使用‘解除魔法’或者解除裝置技能檢定拆除炸彈（DC為“11+鍊金術師CL”）。</p><p class=\"zhtw-credit\"><em>譯者：他化自在天｜書目：專長／UM 極限魔法｜CHM 出處：<a href=\"https://www.goddessfantasy.net/bbs/index.php?topic=52439\">果園原帖</a>（CHM v3.0.4）｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Implant%20Bomb\">Archives of Nethys</a></em></p>"
+      "description": "<p><b><i>你可以將一枚炸彈植入生物體內，並且在其死亡時或者</i></b><b><i>24</i></b><b><i>小時候引爆。</i></b></p><p><b>先決條件</b>：醫療5級，【定時炸彈】科研發現。</p><p><b>專長效果</b>：你可以在一個自願或是無助的生物（一個被你控制的無心智生物被視為自願的，例如一隻殭屍）體內植入一枚炸彈。這耗時1小時並且消耗1次你每日【鍊金炸彈】能力的使用次數。當被植入炸彈的生物死亡或是被破壞時，炸彈在生物的所在格被引爆，就好像你用設置了【定時炸彈】一般（儘管你可以將炸彈的威力設置的比通常更低）。你可以如常將任何影響炸彈效果的科研發現加在植入式炸彈中（例如【酸性炸彈】、【霜凍炸彈】、【煙霧炸彈】等）。炸彈會在被植入生物24小時候自動引爆。</p><p>如果你花費價值150gp的鍊金藥物在每個炸彈傷害骰上（例如5d6的炸彈花費750gp），炸彈不會在24小時候自動引爆，而只會在生物死亡或被破壞時爆炸（24小時後，“植入式炸彈”不再佔用你炸彈的每日使用次數）。</p><p>植入一枚炸彈就好像使用醫療技能治療致命傷害一般，除非生物被魔法治癒或者擁有諸如再生、快速治療之類的能力，否則會在生物身上留下傷疤。一些生物（例如泥形生物、元素、和無實體的生物）無法被植入炸彈。移除一枚植入式炸彈需要先通過一個治療致命傷害的醫療檢定，然後再使用‘解除魔法’或者解除裝置技能檢定拆除炸彈（DC為“11+鍊金術士CL”）。</p><p class=\"zhtw-credit\"><em>譯者：他化自在天｜書目：專長／UM 極限魔法｜CHM 出處：<a href=\"https://www.goddessfantasy.net/bbs/index.php?topic=52439\">果園原帖</a>（CHM v3.0.4）｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Implant%20Bomb\">Archives of Nethys</a></em></p>"
     },
     "Implement Focus": {
       "name": "靈器專攻 Implement Focus",
@@ -7491,7 +7491,7 @@
     },
     "Master Alchemist": {
       "name": "鍊金大師 Master Alchemist",
-      "description": "<p><b><i>你對鍊金術掌握的程度近乎神技。</i></b></p><p><b>先決條件</b>：工藝（鍊金）5級。</p><p><b>專長效果</b>：你的工藝（鍊金）檢定獲得+2加值，你能夠以更快的速度製造普通鍊金物品。當你製造毒藥時，你能夠同時製作等同於你的智力調整值（最低為1）劑毒藥。這些額外的毒藥並不會增加製作所需的時間，但是它們仍舊如常增加材料成本。此外，當你使用工藝（鍊金）製作鍊金物品或者毒藥時，使用物品的金幣（gp）價值當做銀幣（sp）價值來判斷工作的進程（你不需要將金幣價格乘10來得出銀幣價值，而是直接使用金幣的價值替代）</p><p>【PFS】僅限鍊金術師和製毒大師(遊蕩者變體)使用。</p><p class=\"zhtw-credit\"><em>譯者：佐鳥カナコ，四月｜書目：專長／APG 進階玩家手冊｜CHM 出處：<a href=\"https://www.goddessfantasy.net/bbs/index.php?topic=59971\">果園原帖</a>（CHM v3.0.4）｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Master%20Alchemist\">Archives of Nethys</a></em></p>"
+      "description": "<p><b><i>你對鍊金術掌握的程度近乎神技。</i></b></p><p><b>先決條件</b>：工藝（鍊金）5級。</p><p><b>專長效果</b>：你的工藝（鍊金）檢定獲得+2加值，你能夠以更快的速度製造普通鍊金物品。當你製造毒藥時，你能夠同時製作等同於你的智力調整值（最低為1）劑毒藥。這些額外的毒藥並不會增加製作所需的時間，但是它們仍舊如常增加材料成本。此外，當你使用工藝（鍊金）製作鍊金物品或者毒藥時，使用物品的金幣（gp）價值當做銀幣（sp）價值來判斷工作的進程（你不需要將金幣價格乘10來得出銀幣價值，而是直接使用金幣的價值替代）</p><p>【PFS】僅限鍊金術士和製毒大師(遊蕩者變體)使用。</p><p class=\"zhtw-credit\"><em>譯者：佐鳥カナコ，四月｜書目：專長／APG 進階玩家手冊｜CHM 出處：<a href=\"https://www.goddessfantasy.net/bbs/index.php?topic=59971\">果園原帖</a>（CHM v3.0.4）｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Master%20Alchemist\">Archives of Nethys</a></em></p>"
     },
     "Master Combat Performer": {
       "name": "演武大師 Master Combat Performer",
@@ -8707,7 +8707,7 @@
     },
     "Planar Preservationist": {
       "name": "異界博物學者 Planar Preservationist",
-      "description": "<p><b><i>你知道如何像是保存並且復原動物一般對付那些跨位面生物。</i></b></p><p><b>先決條件</b>：博物學者（Preservationist, <u>UM</u>鍊金術師變體）變體職業。</p><p><b>專長效果</b>：你每知道一個‘召喚自然盟友’配方，你學會同級的‘召喚怪物’配方。如果你以後學會了其他的‘召喚自然盟友’配方，你自動學會同級的‘召喚怪物’配方。</p><p class=\"zhtw-credit\"><em>譯者：他化自在天｜書目：專長／UM 極限魔法｜CHM 出處：<a href=\"https://www.goddessfantasy.net/bbs/index.php?topic=52439\">果園原帖</a>（CHM v3.0.4）｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Planar%20Preservationist\">Archives of Nethys</a></em></p>"
+      "description": "<p><b><i>你知道如何像是保存並且復原動物一般對付那些跨位面生物。</i></b></p><p><b>先決條件</b>：博物學者（Preservationist, <u>UM</u>鍊金術士變體）變體職業。</p><p><b>專長效果</b>：你每知道一個‘召喚自然盟友’配方，你學會同級的‘召喚怪物’配方。如果你以後學會了其他的‘召喚自然盟友’配方，你自動學會同級的‘召喚怪物’配方。</p><p class=\"zhtw-credit\"><em>譯者：他化自在天｜書目：專長／UM 極限魔法｜CHM 出處：<a href=\"https://www.goddessfantasy.net/bbs/index.php?topic=52439\">果園原帖</a>（CHM v3.0.4）｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Planar%20Preservationist\">Archives of Nethys</a></em></p>"
     },
     "Planar Sensitivity": {
       "name": "Planar Sensitivity",
@@ -11571,7 +11571,7 @@
     },
     "Subtle Poisoner": {
       "name": "精妙施毒者 Subtle Poisoner",
-      "description": "<p><em>你已經掌握了隱蔽而迅速為武器塗毒的藝術。</em></p><p><strong>先決條件：</strong>巧手5級</p><p><strong>專長效果：</strong>當你拔出一把武器時，你可以以同一個動作的一部分來為武器塗毒。要做到這一點，你必須已經將毒藥拿在手上，並且成功通過DC20的巧手檢定。成功則意味著該劑毒藥已經被使用並且你在不被注意的情況下為武器塗毒。此檢定在你嘗試其他需要巧手檢定動作時（例如拔出隱藏武器）額外進行檢定。如果失敗，則意味著在場的任何生物都可以對你嘗試塗毒的行為進行一次察覺檢定。如果你在該檢定中失敗5點或者更多，你會將自己暴露於毒素中，除非你擁有防止意外中毒的能力，例如鍊金術師的用毒（poison use）能力。</p><p><strong>製造泥怪 OOZE Crafting</strong></p><p>在伊諾皮恩，泥怪培養的技藝不僅鞏固了傳統鍊金術的地位，也為其製造業注入了堅實的基礎。</p><p class=\"zhtw-credit\"><em>書目：PZO9445 鍊金術手冊（Alchemy Manual）／專長｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Subtle%20Poisoner\">Archives of Nethys</a></em></p>"
+      "description": "<p><em>你已經掌握了隱蔽而迅速為武器塗毒的藝術。</em></p><p><strong>先決條件：</strong>巧手5級</p><p><strong>專長效果：</strong>當你拔出一把武器時，你可以以同一個動作的一部分來為武器塗毒。要做到這一點，你必須已經將毒藥拿在手上，並且成功通過DC20的巧手檢定。成功則意味著該劑毒藥已經被使用並且你在不被注意的情況下為武器塗毒。此檢定在你嘗試其他需要巧手檢定動作時（例如拔出隱藏武器）額外進行檢定。如果失敗，則意味著在場的任何生物都可以對你嘗試塗毒的行為進行一次察覺檢定。如果你在該檢定中失敗5點或者更多，你會將自己暴露於毒素中，除非你擁有防止意外中毒的能力，例如鍊金術士的用毒（poison use）能力。</p><p><strong>製造泥怪 OOZE Crafting</strong></p><p>在伊諾皮恩，泥怪培養的技藝不僅鞏固了傳統鍊金術的地位，也為其製造業注入了堅實的基礎。</p><p class=\"zhtw-credit\"><em>書目：PZO9445 鍊金術手冊（Alchemy Manual）／專長｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Subtle%20Poisoner\">Archives of Nethys</a></em></p>"
     },
     "Summon Evil Monster": {
       "name": "Summon Evil Monster",
@@ -11683,7 +11683,7 @@
     },
     "Sure-Handed Alchemy": {
       "name": "嫻熟鍊金 Sure-Handed Alchemy",
-      "description": "<p>你穩定的手法增加了你自發鍊金的成功率並且減少你發生事故的幾率.</p><p><strong>先決條件</strong>：工藝（鍊金）3級.</p><p><strong>專長效果</strong>：當你使用自發鍊金製造物品並嘗試進行工藝（鍊金）檢定時，你從配方里要求的每種材料裡獲得+1的環境加值。只有在自然骰投出1的時候，你的工藝（鍊金）檢定失敗才會引起事故。最後你使用臨時工具進行自發鍊金時不受到罰值。</p><p><strong>事故 Mishaps</strong></p><p>如果你使用自發鍊金術的工藝（鍊金）檢定失敗小於或等於4點，則你可以重新使用這些材料。但是如果你的檢定失敗大於或等於5點，就會發生事故。按照下表投點來決定將要發生的事故。</p><p>d6 事故</p><p>隨機一種材料損毀，其他材料可以重複使用</p><p>全部材料損毀</p><p>所有的材料損毀，並且混合物發生爆炸，對你造成2d6點傷害（一半火焰，一半酸蝕）。通過DC15的反射檢定可以使傷害減半</p><p>每種材料的一半劑量都損壞了，你需要用一個整輪動作才能搶救另一半劑量的材料。</p><p>隨機兩種材料損毀，並且你暴露在一種符合你等級的並且價格不超過你嘗試製造鍊金製品的吸入或接觸性毒素之中（由GM決定）</p><p>所有的材料損毀，並且鍊金工具（如果使用的是鍊金師工作台，則隨機一種鍊金術師工作台中有的工具）損壞了</p><p class=\"zhtw-credit\"><em>書目：PZO9445 鍊金術手冊（Alchemy Manual）／自發鍊金術｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Sure-Handed%20Alchemy\">Archives of Nethys</a></em></p>"
+      "description": "<p>你穩定的手法增加了你自發鍊金的成功率並且減少你發生事故的幾率.</p><p><strong>先決條件</strong>：工藝（鍊金）3級.</p><p><strong>專長效果</strong>：當你使用自發鍊金製造物品並嘗試進行工藝（鍊金）檢定時，你從配方里要求的每種材料裡獲得+1的環境加值。只有在自然骰投出1的時候，你的工藝（鍊金）檢定失敗才會引起事故。最後你使用臨時工具進行自發鍊金時不受到罰值。</p><p><strong>事故 Mishaps</strong></p><p>如果你使用自發鍊金術的工藝（鍊金）檢定失敗小於或等於4點，則你可以重新使用這些材料。但是如果你的檢定失敗大於或等於5點，就會發生事故。按照下表投點來決定將要發生的事故。</p><p>d6 事故</p><p>隨機一種材料損毀，其他材料可以重複使用</p><p>全部材料損毀</p><p>所有的材料損毀，並且混合物發生爆炸，對你造成2d6點傷害（一半火焰，一半酸蝕）。通過DC15的反射檢定可以使傷害減半</p><p>每種材料的一半劑量都損壞了，你需要用一個整輪動作才能搶救另一半劑量的材料。</p><p>隨機兩種材料損毀，並且你暴露在一種符合你等級的並且價格不超過你嘗試製造鍊金製品的吸入或接觸性毒素之中（由GM決定）</p><p>所有的材料損毀，並且鍊金工具（如果使用的是鍊金師工作台，則隨機一種鍊金術士工作台中有的工具）損壞了</p><p class=\"zhtw-credit\"><em>書目：PZO9445 鍊金術手冊（Alchemy Manual）／自發鍊金術｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Sure-Handed%20Alchemy\">Archives of Nethys</a></em></p>"
     },
     "Surface Scout": {
       "name": "Surface Scout",
