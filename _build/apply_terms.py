@@ -168,6 +168,18 @@ WORDS = [
     (r'圖標', '圖示'),
 ]
 
+# ---------------------------------------------------------------
+# CLASS_TW：職業名統一成 CHM 的寫法，所有檔的名稱與內文都套，只有繁體版（維護者 2026-12-24 定）。
+# 「反聖騎士」「業餘銃士」跟著變成「反聖武士」「業餘槍手」，也是他定的
+# ---------------------------------------------------------------
+CLASS_TW = [
+    (r'騎士騎將|騎將騎將|騎將', '騎士'),   # Cavalier；要排在聖騎士前面（上游有一處「聖騎將」）
+    (r'騎士騎士', '騎士'),
+    (r'聖騎士', '聖武士'),       # Paladin、Antipaladin
+    (r'銃士', '槍手'),           # Gunslinger
+    (r'戰爭祭司', '戰鬥祭司'),    # Warpriest
+]
+
 # 不能動的片段：HTML 標籤、網址、@UUID[...] 的識別碼
 PROTECT = re.compile(r'<[^>]+>|https?://[^\s"<>]+|@\w+\[[^\]]*\]')
 
@@ -261,7 +273,7 @@ def run(folder, cn, dry):
         import opencc
         _t = opencc.OpenCC('tw2s')
         conv = _t.convert
-    rules = make_rules(TERM, cn) + ([] if cn else make_rules(WORDS, False))
+    rules = make_rules(TERM, cn) + ([] if cn else make_rules(WORDS + CLASS_TW, False))
     names = dict(NAME)
     for a, b in TWINS.items():
         if a in names:

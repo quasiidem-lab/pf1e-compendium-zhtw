@@ -12425,7 +12425,7 @@
     },
     "Drunkard's Breath": {
       "name": "醉漢吐息 (Drunkard's Breath)",
-      "description": "<p>出處：虛空之子（Pathfinder #14: Children of the Void）pg.61</p><p>學派：咒法系（創造）</p><p>等級：吟遊詩人2，牧師/先知2，歌者2，戰爭祭司2 （凱登·凱連）</p><p>施法時間：標準動作</p><p>成分：言語，姿勢，材料（一個臭雞蛋或捲心菜葉）</p><p>射程：30尺錐形</p><p>持續時間：1輪/施法者等級</p><p>豁免：強韌, 通過則無效; 見後文</p><p>法術抗力：否</p><p>此法術從你口中擴散，效果除上述外如同臭雲術。法術效果幾乎不可視且不會阻礙視線。法術造成的反胃效果如同嚴重宿醉。這是一個毒素效果。凱登·凱連的教會使用此法術驅散人群，比如慶功宴上場面失控之類的場景。</p><p class=\"zhtw-credit\"><em>書目：法術／二度黑暗/黑暗再臨｜AoN 出處：<a href=\"https://aonprd.com/SpellDisplay.aspx?ItemName=Drunkard&#x27;s%20Breath\">Archives of Nethys</a></em></p>",
+      "description": "<p>出處：虛空之子（Pathfinder #14: Children of the Void）pg.61</p><p>學派：咒法系（創造）</p><p>等級：吟遊詩人2，牧師/先知2，歌者2，戰鬥祭司2 （凱登·凱連）</p><p>施法時間：標準動作</p><p>成分：言語，姿勢，材料（一個臭雞蛋或捲心菜葉）</p><p>射程：30尺錐形</p><p>持續時間：1輪/施法者等級</p><p>豁免：強韌, 通過則無效; 見後文</p><p>法術抗力：否</p><p>此法術從你口中擴散，效果除上述外如同臭雲術。法術效果幾乎不可視且不會阻礙視線。法術造成的反胃效果如同嚴重宿醉。這是一個毒素效果。凱登·凱連的教會使用此法術驅散人群，比如慶功宴上場面失控之類的場景。</p><p class=\"zhtw-credit\"><em>書目：法術／二度黑暗/黑暗再臨｜AoN 出處：<a href=\"https://aonprd.com/SpellDisplay.aspx?ItemName=Drunkard&#x27;s%20Breath\">Archives of Nethys</a></em></p>",
       "actions": [
         {
           "name": "施法",
@@ -30665,7 +30665,7 @@
     },
     "Realm Retribution": {
       "name": "領域懲戒 (Realm Retribution)",
-      "description": "<p><strong>等級：</strong>牧師/先知 8，審判者 6，戰鬥祭司 6</p><p><strong>施法時間：</strong>標準動作</p><p><strong>成分：</strong>語言，姿勢</p><p><strong>範圍：</strong>接觸</p><p><strong>目標：</strong>接觸到的生物</p><p><strong>持續時間：</strong>1輪/等級</p><p><strong>豁免：</strong>意志無效（見下文）</p><p><strong>法術抗力：</strong>否</p><p>目標進行的所有攻擊都會符合你的陣營，視情況被視為混亂、邪惡、善良或守序。如果你的陣營包括多個陣營成分，例如守序善良，你可以選擇一個陣營成分賦予目標。每當目標確認對一個生物確認重擊或受到一個生物的傷害時，該生物必須嘗試一次意志豁免。如果豁免失敗，該生物將如同受到<em>異界傳送</em>效果一樣，被送往與你的陣營相匹配的外層位面，然後法術結束。戰爭祭司在以準備該法術、確定DC等為目的時將該法術視為6環牧師法術。</p><p class=\"zhtw-credit\"><em>書目：PZO9496 傳奇編年史（Chronicle of Legends）／法術｜AoN 出處：<a href=\"https://aonprd.com/SpellDisplay.aspx?ItemName=Realm%20Retribution\">Archives of Nethys</a></em></p>",
+      "description": "<p><strong>等級：</strong>牧師/先知 8，審判者 6，戰鬥祭司 6</p><p><strong>施法時間：</strong>標準動作</p><p><strong>成分：</strong>語言，姿勢</p><p><strong>範圍：</strong>接觸</p><p><strong>目標：</strong>接觸到的生物</p><p><strong>持續時間：</strong>1輪/等級</p><p><strong>豁免：</strong>意志無效（見下文）</p><p><strong>法術抗力：</strong>否</p><p>目標進行的所有攻擊都會符合你的陣營，視情況被視為混亂、邪惡、善良或守序。如果你的陣營包括多個陣營成分，例如守序善良，你可以選擇一個陣營成分賦予目標。每當目標確認對一個生物確認重擊或受到一個生物的傷害時，該生物必須嘗試一次意志豁免。如果豁免失敗，該生物將如同受到<em>異界傳送</em>效果一樣，被送往與你的陣營相匹配的外層位面，然後法術結束。戰鬥祭司在以準備該法術、確定DC等為目的時將該法術視為6環牧師法術。</p><p class=\"zhtw-credit\"><em>書目：PZO9496 傳奇編年史（Chronicle of Legends）／法術｜AoN 出處：<a href=\"https://aonprd.com/SpellDisplay.aspx?ItemName=Realm%20Retribution\">Archives of Nethys</a></em></p>",
       "actions": [
         {
           "name": "施法",

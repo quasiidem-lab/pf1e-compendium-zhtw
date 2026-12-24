@@ -32,7 +32,10 @@ _cc = opencc.OpenCC('s2tw')
 KNOWN_REMOVED = {f'pf1-bestiary.bestiary-{n}.json' for n in ('00', '02', '04', '06', '08', '11', '15', '20')} | {
     'pf1.commonbuffs.json', 'pf1.mythicpaths.json', 'pf1.pf1e-rules.json', 'pf1.racialhd.json'}
 KNOWN_ADDED = {'pf1.basic-monsters.json', 'pf1.monster-templates.json', 'pf1.template-abilities.json',
-               'pf1.monster-abilities.json'}
+               'pf1.monster-abilities.json',
+               # 變體、變體能力、種族特性、背景特性（_build/chm_packs.py，2026-12-24）
+               'pf1e-archetypes.pf-archetypes.json', 'pf1e-archetypes.pf-arch-features.json',
+               'pf-content.pf-racial-traits.json', 'pf-content.pf-traits.json'}
 
 # 與 build_compendium.py 的 PLACEHOLDER 同義：只認真正的 HTML 標籤。
 # 若這裡用寬鬆的 `<[^>]+>`，<水晶球 (crystal ball)> 這種偽標籤在轉換前後

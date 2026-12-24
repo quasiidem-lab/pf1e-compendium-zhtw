@@ -895,7 +895,7 @@
     },
     "Black Powder Spectacle": {
       "name": "黑火藥表演 Black Powder Spectacle",
-      "description": "<b>專長類型：</b>CombatPerformance<br/><br/><em>你能夠犧牲一些火藥來製造出讓人驚歎的畫卷。</em><br/><br/><b>先決條件: </b>業餘銃士或勇毅（Grit）職業能力，基本攻擊加值+4。<br/><br/><b>專長效果: </b>當你花費迅捷動作來嘗試演武檢定時，你能夠犧牲單次射擊所需要的一發定裝彈（cartridge）或一份黑火藥（black powder）來產生一聲鳴響或引人注目的閃光。若你選擇讓你的武器發出鳴響，那麼你在1輪內的所有威嚇檢定均會獲得+4加值。若你選擇製造閃光，那麼1輪內你所嘗試的任何表演檢定均會獲得+4加值。<br/><br/><b>資源出處: </b>Inner Sea Combat pg. 12<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Black%20Powder%20Spectacle<br/><br/><b>戰策增益：</b>你可以消耗2點耐力來在使用黑火藥表演進行威嚇檢定和演武檢定時獲得+4加值，持續1輪。<br/><br/><b>戰策資源出處: </b>Weapon Master's Handbook pg. 24"
+      "description": "<b>專長類型：</b>CombatPerformance<br/><br/><em>你能夠犧牲一些火藥來製造出讓人驚歎的畫卷。</em><br/><br/><b>先決條件: </b>業餘槍手或勇毅（Grit）職業能力，基本攻擊加值+4。<br/><br/><b>專長效果: </b>當你花費迅捷動作來嘗試演武檢定時，你能夠犧牲單次射擊所需要的一發定裝彈（cartridge）或一份黑火藥（black powder）來產生一聲鳴響或引人注目的閃光。若你選擇讓你的武器發出鳴響，那麼你在1輪內的所有威嚇檢定均會獲得+4加值。若你選擇製造閃光，那麼1輪內你所嘗試的任何表演檢定均會獲得+4加值。<br/><br/><b>資源出處: </b>Inner Sea Combat pg. 12<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Black%20Powder%20Spectacle<br/><br/><b>戰策增益：</b>你可以消耗2點耐力來在使用黑火藥表演進行威嚇檢定和演武檢定時獲得+4加值，持續1輪。<br/><br/><b>戰策資源出處: </b>Weapon Master's Handbook pg. 24"
     },
     "Blackfire Summoning": {
       "name": "Blackfire Summoning",
@@ -4183,7 +4183,7 @@
     },
     "Extra Grit": {
       "name": "額外勇毅 Extra Grit",
-      "description": "<b>專長類型：</b>Grit<br/><br/><em>你比一般的銃士更為勇毅。</em><br/><br/><b>先決條件: </b>【勇毅】職業特性或業餘銃士專長。<br/><br/><b>專長效果: </b>你每天獲得2點額外勇毅點，你的勇毅點上限增加2點。<br/><br/><b>特殊說明: </b>如果你擁有銃士職業等級，你可以選擇這個專長多次。<br/><br/><b>通常狀況: </b>如果你是一個銃士，你每天獲得等同你感知調整值的勇毅點，同時這也是你的勇毅點上限值。如果你擁有“業餘銃士”專長，你每天獲得1點勇毅點，而你的勇毅點上限等於你的感知調整值。<br/><br/><b>資源出處: </b>Ultimate Combat pg. 100<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Extra%20Grit"
+      "description": "<b>專長類型：</b>Grit<br/><br/><em>你比一般的槍手更為勇毅。</em><br/><br/><b>先決條件: </b>【勇毅】職業特性或業餘槍手專長。<br/><br/><b>專長效果: </b>你每天獲得2點額外勇毅點，你的勇毅點上限增加2點。<br/><br/><b>特殊說明: </b>如果你擁有槍手職業等級，你可以選擇這個專長多次。<br/><br/><b>通常狀況: </b>如果你是一個槍手，你每天獲得等同你感知調整值的勇毅點，同時這也是你的勇毅點上限值。如果你擁有“業餘槍手”專長，你每天獲得1點勇毅點，而你的勇毅點上限等於你的感知調整值。<br/><br/><b>資源出處: </b>Ultimate Combat pg. 100<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Extra%20Grit"
     },
     "Extra Hail of Arrows": {
       "name": "額外箭雨 Extra Hail of Arrows",
@@ -7443,7 +7443,7 @@
     },
     "Marksman's Utility": {
       "name": "萬能射擊 Marksman's Utility",
-      "description": "<b>專長類型：</b>Weapon Mastery<br/><br/><em>你對於遠程武器的嫻熟運用使你可以用它們來發動一些需要火器進行精確打擊才能做到的效果。</em><br/><br/><b>先決條件: </b>BAB+6，對所選遠程武器擁有戰士武器訓練（Weapon Training）職業能力。<br/><br/><b>專長效果: </b>你可以使用一件你所擅長的所選遠程武器來發動銃士的萬用射擊UC勇毅動作。如果你本身就擁有萬用射擊勇毅動作，那麼你可以在發動萬用射擊的攻擊檢定上獲得+4加值，並且可以在沒有勇毅點數的情況下使用萬用射擊<br/><br/><b>特殊說明: </b>銃士可以忽略武器訓練職業能力的先決條件來選擇本專長。<br/><br/><b>資源出處: </b>Weapon Masters Handbook pg. 21<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Marksman's%20Utility"
+      "description": "<b>專長類型：</b>Weapon Mastery<br/><br/><em>你對於遠程武器的嫻熟運用使你可以用它們來發動一些需要火器進行精確打擊才能做到的效果。</em><br/><br/><b>先決條件: </b>BAB+6，對所選遠程武器擁有戰士武器訓練（Weapon Training）職業能力。<br/><br/><b>專長效果: </b>你可以使用一件你所擅長的所選遠程武器來發動槍手的萬用射擊UC勇毅動作。如果你本身就擁有萬用射擊勇毅動作，那麼你可以在發動萬用射擊的攻擊檢定上獲得+4加值，並且可以在沒有勇毅點數的情況下使用萬用射擊<br/><br/><b>特殊說明: </b>槍手可以忽略武器訓練職業能力的先決條件來選擇本專長。<br/><br/><b>資源出處: </b>Weapon Masters Handbook pg. 21<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Marksman's%20Utility"
     },
     "Martial Dominance": {
       "name": "武裝權威 Martial Dominance",
@@ -9375,7 +9375,7 @@
     },
     "Redirected Shot": {
       "name": "撞球射藝 Redirected Shot",
-      "description": "<b>專長類型：</b>CombatGrit<br/><br/><em>你能以讓人咋舌的精準度改變盟友那糟糕的射擊彈道。</em><br/><br/><b>先決條件: </b>業餘銃士或勇毅（Grit）職業能力，致命瞄準，近距射擊，精準射擊。<br/><br/><b>專長效果: </b>只要你至少還保留1點勇毅，那麼你就能在一個盟友做出遠程攻擊檢定，但是在檢定結果揭示出來之前，使用已經裝填好的火器對正在向著目標運動的彈藥開火以變更它的路徑。使用你最高的攻擊加值進行一次攻擊檢定，並且使用你的結果來替代盟友原本的攻擊檢定。若成功命中，那麼盟友的攻擊會如常造成傷害。你在每輪中可以執行此動作的次數至多等同於你的感知加值（最低為1）。<br/><br/><b>資源出處: </b>Inner Sea Combat pg. 17<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Redirected%20Shot<br/><br/><b>戰策增益：</b>通過消耗4點耐力，你可以在每輪中額外使用一次該專長。<br/><br/><b>戰策資源出處: </b>Weapon Master's Handbook pg. 25"
+      "description": "<b>專長類型：</b>CombatGrit<br/><br/><em>你能以讓人咋舌的精準度改變盟友那糟糕的射擊彈道。</em><br/><br/><b>先決條件: </b>業餘槍手或勇毅（Grit）職業能力，致命瞄準，近距射擊，精準射擊。<br/><br/><b>專長效果: </b>只要你至少還保留1點勇毅，那麼你就能在一個盟友做出遠程攻擊檢定，但是在檢定結果揭示出來之前，使用已經裝填好的火器對正在向著目標運動的彈藥開火以變更它的路徑。使用你最高的攻擊加值進行一次攻擊檢定，並且使用你的結果來替代盟友原本的攻擊檢定。若成功命中，那麼盟友的攻擊會如常造成傷害。你在每輪中可以執行此動作的次數至多等同於你的感知加值（最低為1）。<br/><br/><b>資源出處: </b>Inner Sea Combat pg. 17<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Redirected%20Shot<br/><br/><b>戰策增益：</b>通過消耗4點耐力，你可以在每輪中額外使用一次該專長。<br/><br/><b>戰策資源出處: </b>Weapon Master's Handbook pg. 25"
     },
     "Redistributed Might": {
       "name": "觸力旁通 Redistributed Might",
@@ -9883,7 +9883,7 @@
     },
     "Secret Stash Deed": {
       "name": "未雨綢繆 Secret Stash Deed",
-      "description": "<b>專長類型：</b>Grit<br/><br/><em>你如此擅長於把小包的彈藥和黑火藥藏在身上，有時候你甚至會在你找到它們時感到吃驚。</em><br/><br/><b>先決條件: </b>【勇毅】職業特性或業餘銃士專長，巧手1級。<br/><br/><b>專長效果: </b>在戰鬥中，消耗1點勇毅點，在你身上某個隱蔽的地方，恢復一份子彈和一份黑火藥、或是一發鍊金子彈，即使你直到現在都忘記了其存在。如果那份子彈、黑火藥、或是鍊金子彈是普通貨，你不需要掏錢。如果你要恢復其他種類的彈藥，你必須從你的角色的財產中支付其價格。這個銃技的勇毅點數消耗不能被“招牌動作”專長，“純正勇毅”職業特性，或任何能減少你勇毅點數消耗的類似效果所減少。你在賭博時的任何巧手檢定都獲得+4加值。<br/><br/><b>資源出處: </b>Ultimate Combat pg. 116<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Secret%20Stash%20Deed"
+      "description": "<b>專長類型：</b>Grit<br/><br/><em>你如此擅長於把小包的彈藥和黑火藥藏在身上，有時候你甚至會在你找到它們時感到吃驚。</em><br/><br/><b>先決條件: </b>【勇毅】職業特性或業餘槍手專長，巧手1級。<br/><br/><b>專長效果: </b>在戰鬥中，消耗1點勇毅點，在你身上某個隱蔽的地方，恢復一份子彈和一份黑火藥、或是一發鍊金子彈，即使你直到現在都忘記了其存在。如果那份子彈、黑火藥、或是鍊金子彈是普通貨，你不需要掏錢。如果你要恢復其他種類的彈藥，你必須從你的角色的財產中支付其價格。這個銃技的勇毅點數消耗不能被“招牌動作”專長，“純正勇毅”職業特性，或任何能減少你勇毅點數消耗的類似效果所減少。你在賭博時的任何巧手檢定都獲得+4加值。<br/><br/><b>資源出處: </b>Ultimate Combat pg. 116<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Secret%20Stash%20Deed"
     },
     "Secured Armor": {
       "name": "護心盔甲 Secured Armor",
@@ -9931,7 +9931,7 @@
     },
     "Selective Spell": {
       "name": "甄選法術 Selective Spell",
-      "description": "<b>專長類型：</b>Metamagic<br/><br/><em>你的盟友不用擔心被誤傷。</em><br/><br/><b>先決條件: </b>法術辨識10級。<br/><br/><b>專長效果: </b>當你施放持續時間為立即（instantaneous）並且影響一片區域的甄選法術時，你可以選擇在這片區域中一定數量的目標。目標的數量等同於施法關鍵屬性修正（對於吟遊詩人、先知、聖騎士、術士以及召喚師來說是魅力；對於女巫以及法師來說是智力；對於牧師、德魯伊、審判者和遊俠來說是感知）。這些目標會從你的法術效果中排除出來。甄選法術會佔用比法術的實際環級高1環的法術位。不會影響一片區域的法術不會由此專長獲益。<br/><br/><b>資源出處: </b>Advanced Players Guide pg. 168<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Selective%20Spell"
+      "description": "<b>專長類型：</b>Metamagic<br/><br/><em>你的盟友不用擔心被誤傷。</em><br/><br/><b>先決條件: </b>法術辨識10級。<br/><br/><b>專長效果: </b>當你施放持續時間為立即（instantaneous）並且影響一片區域的甄選法術時，你可以選擇在這片區域中一定數量的目標。目標的數量等同於施法關鍵屬性修正（對於吟遊詩人、先知、聖武士、術士以及召喚師來說是魅力；對於女巫以及法師來說是智力；對於牧師、德魯伊、審判者和遊俠來說是感知）。這些目標會從你的法術效果中排除出來。甄選法術會佔用比法術的實際環級高1環的法術位。不會影響一片區域的法術不會由此專長獲益。<br/><br/><b>資源出處: </b>Advanced Players Guide pg. 168<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Selective%20Spell"
     },
     "Self-Exiled Noble": {
       "name": "自我放逐 Self-Exiled Noble",
@@ -10239,7 +10239,7 @@
     },
     "Shielded Gauntlet Attack": {
       "name": "鐵手·擊 Shielded Gauntlet Attack",
-      "description": "<p><em>你的鐵手套使你能充分利用對方的弱點。</em></p><p><b>先決條件</b>：鐵手流，武器專攻(鐵手套或帶刺鐵手套)，擅長小圓盾和輕盾</p><p><b>專長效果</b>：開啟鐵手流時，計算你的鐵手套(或帶刺鐵手套)傷害時使用戰爭祭司的神聖武器傷害值，將你的BAB-4視作戰爭祭司等級來決定。本流派還可以讓你每輪進行一次藉機攻擊，不算在你最大的藉機攻擊次數之內。這次藉機攻擊必須使用你的鐵手套(或帶刺鐵手套)進行攻擊，或者進行繳械或盜取<sup>APG</sup>戰技。你不會因使用這兩個戰技而引起藉機攻擊，並且可以使用該藉機攻擊嘗試進行盜取戰技即便它通常需要一個標準動作。</p><p class=\"zhtw-credit\"><em>譯者：Junior_DD｜書目：專長／護甲大師｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Shielded%20Gauntlet%20Attack\">Archives of Nethys</a></em></p>"
+      "description": "<p><em>你的鐵手套使你能充分利用對方的弱點。</em></p><p><b>先決條件</b>：鐵手流，武器專攻(鐵手套或帶刺鐵手套)，擅長小圓盾和輕盾</p><p><b>專長效果</b>：開啟鐵手流時，計算你的鐵手套(或帶刺鐵手套)傷害時使用戰鬥祭司的神聖武器傷害值，將你的BAB-4視作戰鬥祭司等級來決定。本流派還可以讓你每輪進行一次藉機攻擊，不算在你最大的藉機攻擊次數之內。這次藉機攻擊必須使用你的鐵手套(或帶刺鐵手套)進行攻擊，或者進行繳械或盜取<sup>APG</sup>戰技。你不會因使用這兩個戰技而引起藉機攻擊，並且可以使用該藉機攻擊嘗試進行盜取戰技即便它通常需要一個標準動作。</p><p class=\"zhtw-credit\"><em>譯者：Junior_DD｜書目：專長／護甲大師｜AoN 出處：<a href=\"https://aonprd.com/FeatDisplay.aspx?ItemName=Shielded%20Gauntlet%20Attack\">Archives of Nethys</a></em></p>"
     },
     "Shielded Gauntlet Master": {
       "name": "鐵手·技 Shielded Gauntlet Master",
@@ -10351,7 +10351,7 @@
     },
     "Signature Deed": {
       "name": "招牌動作 Signature Deed",
-      "description": "<b>專長類型：</b>Grit<br/><br/><em>你因一個特定的銃技而聞名，而且你這個動作時特別輕鬆。</em><br/><br/><b>先決條件: </b>【勇毅】職業特性，銃士11級。<br/><br/><b>專長效果: </b>選擇一個必須消耗勇毅點的、你可用的銃技。每輪一次，你可以少消耗1點勇毅點（最少為0）來使用這個銃技。如果使用這個銃技所需勇毅點消耗減少到0，你可以在你擁有至少1點勇毅點時任意使用。<br/><br/><b>資源出處: </b>Ultimate Combat pg. 119<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Signature%20Deed"
+      "description": "<b>專長類型：</b>Grit<br/><br/><em>你因一個特定的銃技而聞名，而且你這個動作時特別輕鬆。</em><br/><br/><b>先決條件: </b>【勇毅】職業特性，槍手11級。<br/><br/><b>專長效果: </b>選擇一個必須消耗勇毅點的、你可用的銃技。每輪一次，你可以少消耗1點勇毅點（最少為0）來使用這個銃技。如果使用這個銃技所需勇毅點消耗減少到0，你可以在你擁有至少1點勇毅點時任意使用。<br/><br/><b>資源出處: </b>Ultimate Combat pg. 119<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Signature%20Deed"
     },
     "Signature Strike Style": {
       "name": "印黥流 Signature Strike Style",
@@ -11899,7 +11899,7 @@
     },
     "Targeted Blow": {
       "name": "瞄準一擊 Targeted Blow",
-      "description": "<b>專長類型：</b>Weapon Mastery<br/><br/><em>你能夠精確地傷害對手的某一身體部位。</em><br/><br/><b>先決條件: </b>力量13，BAB+9，對所選近戰武器擁有戰士武器訓練（Weapon Training）職業能力。<br/><br/><b>專長效果: </b>以一個標準動作，你可以以所選的近戰武器發動一次攻擊，瞄準敵人身體的特定部位。如果攻擊成功命中，你造成相當於銃士的精確瞄準（Targeting）勇毅動作的效果。你每天可以發動本專長的效果兩次，在你的基礎攻擊加值達到+10，+15和+20時可以獲得額外一次每日使用次數。<br/><br/><b>資源出處: </b>Weapon Masters Handbook pg. 22<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Targeted%20Blow"
+      "description": "<b>專長類型：</b>Weapon Mastery<br/><br/><em>你能夠精確地傷害對手的某一身體部位。</em><br/><br/><b>先決條件: </b>力量13，BAB+9，對所選近戰武器擁有戰士武器訓練（Weapon Training）職業能力。<br/><br/><b>專長效果: </b>以一個標準動作，你可以以所選的近戰武器發動一次攻擊，瞄準敵人身體的特定部位。如果攻擊成功命中，你造成相當於槍手的精確瞄準（Targeting）勇毅動作的效果。你每天可以發動本專長的效果兩次，在你的基礎攻擊加值達到+10，+15和+20時可以獲得額外一次每日使用次數。<br/><br/><b>資源出處: </b>Weapon Masters Handbook pg. 22<br/><br/><b>原文索引: </b>https://www.aonprd.com/FeatDisplay.aspx?ItemName=Targeted%20Blow"
     },
     "Taskmaster": {
       "name": "監工 Taskmaster",

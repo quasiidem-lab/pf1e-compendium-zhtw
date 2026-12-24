@@ -6,13 +6,15 @@ Pathfinder 1e 系統合集包內容（法術、專長、物品、怪物等）的
 
 ## 內容
 
-31,451 條字串，涵蓋 22 個翻譯檔：
+57,977 條字串，涵蓋 26 個翻譯檔：
 
 | 檔案 | 內容 |
 |---|---|
 | `pf1.spells.json` | 3,029 個法術（98% 已譯） |
 | `pf-content.pf-feats.json` | 3,328 個專長 |
 | `pf1.class-abilities.json` | 4,352 個職業能力 |
+| `pf1e-archetypes.pf-archetypes.json`、`pf1e-archetypes.pf-arch-features.json` | 職業變體、變體職業能力 |
+| `pf-content.pf-racial-traits.json`、`pf-content.pf-traits.json` | 種族特性、背景特性 |
 | `pf1.items.json` | 物品 |
 | `pf1.basic-monsters.json` | 基礎怪物（系統內建 15 隻，名稱） |
 | `pf1.monster-templates.json`、`pf1.template-abilities.json`、`pf1.monster-abilities.json` | 怪物模板、模板能力、怪物能力（名稱） |
@@ -21,14 +23,14 @@ Pathfinder 1e 系統合集包內容（法術、專長、物品、怪物等）的
 ## 譯文來源
 
 1. **果園 PF1 CHM 大全集**（v0.2.0 起，優先）：CHM 收錄的條目，名稱與內文直接採用 CHM 繁體版。
-   每條結尾附出處行：譯者、書目、果園原帖、AoN。目前涵蓋專長與法術。
+   每條結尾附出處行：譯者、書目、果園原帖、AoN。目前涵蓋專長、法術、職業變體、變體職業能力、種族特性、背景特性。
 2. **上游譯稿**：CHM 沒有的條目，沿用 [fvtt-cn/pf1e_compendium_chn](https://github.com/fvtt-cn/pf1e_compendium_chn) 簡體譯稿的繁化版。
 
 詳見 [`NOTICE.md`](NOTICE.md)。
 
 ## 覆蓋率
 
-上游譯稿本身就不完整。名稱已譯的條目數，2026-10-11 在 Foundry 13.351＋PF1 11.11 實測（專長、法術已含 CHM 補譯）：
+上游譯稿本身就不完整。名稱已譯的條目數，2026-10-11 在 Foundry 13.351＋PF1 11.11 實測（專長、法術已含 CHM 補譯）；變體、種族特性、背景特性四列與兩列專長是 2026-12-24 的數字：
 
 | 合集包 | 名稱已譯 |
 |---|---:|
@@ -36,8 +38,12 @@ Pathfinder 1e 系統合集包內容（法術、專長、物品、怪物等）的
 | 護甲與盾牌 | 62／66 |
 | 種族 | 59／80 |
 | 武器彈藥 | 346／474 |
-| 附加專長（pf-content） | 2,366／3,251 |
-| 專長（pf1.feats） | 246／313 |
+| 附加專長（pf-content） | 2,713／3,251 |
+| 專長（pf1.feats） | 272／313 |
+| 職業變體（pf1e-archetypes） | 1,160／1,268 |
+| 變體職業能力（pf1e-archetypes） | 3,449／4,824 |
+| 種族特性（pf-content） | 1,015／1,642 |
+| 背景特性（pf-content） | 1,142／1,983 |
 | 職業能力 | 2,565／4,651 |
 | 物品 | 274／1,031 |
 
